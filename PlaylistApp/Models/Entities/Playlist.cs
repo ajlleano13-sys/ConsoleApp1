@@ -1,4 +1,5 @@
-﻿namespace PlaylistApp.Models.Entities
+﻿
+namespace PlaylistApp.Models.Entities
 {
     public class Playlist
     {

@@ -15,4 +15,5 @@ app.UseSession();
 app.MapControllerRoute(
 name: "default",
 pattern: "{controller=Auth}/{action=Login}/{id?}");
+
 app.Run();

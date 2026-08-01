@@ -8,6 +8,7 @@ namespace PlaylistApp.Controllers
     [AuthorizeSession]
     public class PlaylistController : Controller
     {
+       
         [HttpGet]
         public IActionResult Index()
         {
@@ -61,6 +62,7 @@ namespace PlaylistApp.Controllers
             }
 
             MockDatabase.Playlists.Add(playlist);
+
             return RedirectToAction("Index");
         }
     }

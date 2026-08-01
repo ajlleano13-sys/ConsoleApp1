@@ -1,0 +1,61 @@
+﻿@model PlaylistApp.Models.DTOs.LoginDto
+
+<div class="login-container">
+
+    <div>
+        <div class="login-card">
+
+            <h2 class="login-title">
+                🎵 PlaylistApp
+            </h2>
+
+            <p class="text-center text-muted mb-4">
+                Sign in to manage your playlists
+            </p>
+
+            <form asp-action="Login" method="post">
+
+                <div class="mb-3">
+                    <label asp-for="Username" class="form-label">
+                        Username
+                    </label>
+
+                    <input asp-for="Username"
+                           class="form-control"
+                           placeholder="Enter your username" />
+
+                    <span asp-validation-for="Username"
+                          class="text-danger">
+                    </span>
+                </div>
+
+                <div class="mb-4">
+                    <label asp-for="Password" class="form-label">
+                        Password
+                    </label>
+
+                    <input asp-for="Password"
+                           type="password"
+                           class="form-control"
+                           placeholder="Enter your password" />
+
+                    <span asp-validation-for="Password"
+                          class="text-danger">
+                    </span>
+                </div>
+
+                <button type="submit" class="login-btn">
+                    Login
+                </button>
+
+            </form>
+
+        </div>
+
+        <p class="login-hint">
+            Demo Account: <b>admin</b> / <b>password123</b>
+        </p>
+
+    </div>
+
+</div>

@@ -1,0 +1,156 @@
+/* BLUE THEME LOGIN PAGE */
+
+body {
+    background: linear-gradient(135deg, #071a52, #0b3d91, #1677ff);
+    min-height: 100vh;
+}
+
+/* Login container */
+.login-container {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Login card */
+.login-card {
+    width: 420px;
+    padding: 35px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 15px 40px rgba(0, 25, 90, 0.4);
+    border: none;
+}
+
+/* Login title */
+.login-title {
+    color: #0b3d91;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Labels */
+.login-card label {
+    color: #12356b;
+    font-weight: 600;
+}
+
+/* Input boxes */
+.login-card .form-control {
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid #b8cdf0;
+}
+
+    /* Input when clicked */
+    .login-card .form-control:focus {
+        border-color: #1677ff;
+        box-shadow: 0 0 0 0.2rem rgba(22, 119, 255, 0.2);
+    }
+
+/* Login button */
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #0b3d91, #1677ff);
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+    .login-btn:hover {
+        background: linear-gradient(90deg, #062a68, #0b5ed7);
+        transform: translateY(-2px);
+        box-shadow: 0 7px 15px rgba(11, 61, 145, 0.35);
+    }
+
+/* Hint */
+.login-hint {
+    text-align: center;
+    color: white;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* Navbar */
+.navbar {
+    background: #062a68 !important;
+}
+
+    .navbar-brand,
+    .navbar .nav-link {
+        color: white !important;
+    }
+
+        .navbar .nav-link:hover {
+            color: #8fc1ff !important;
+        }
+
+/* Footer */
+.footer {
+    background-color: #062a68;
+    color: white;
+    border: none;
+}
+body {
+    background: linear-gradient(135deg, #081b4d, #2455d6);
+    min-height: 100vh;
+}
+
+
+.playlist-header h1 {
+    color: white;
+}
+
+
+.playlist-card {
+    border-radius: 15px;
+    overflow: hidden;
+    border: none;
+}
+
+
+.card-header {
+    background: linear-gradient(90deg,#0d47a1,#1565c0);
+    padding: 20px;
+}
+
+
+.table thead {
+    background: #101820;
+    color: white;
+}
+
+
+.table tbody tr {
+    background: white;
+    transition: 0.3s;
+}
+
+
+    .table tbody tr:hover {
+        transform: scale(1.01);
+        background: #e3f2fd;
+    }
+
+
+.btn-primary {
+    background: #2979ff;
+    border: none;
+}
+
+
+    .btn-primary:hover {
+        background: #0d47a1;
+    }
+
+
+.btn {
+    border-radius: 20px;
+    margin: 2px;
+}
